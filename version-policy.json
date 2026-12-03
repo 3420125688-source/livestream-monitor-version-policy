@@ -1,0 +1,11 @@
+{
+  "policy": {
+    "schema": 1,
+    "product": "livestream-monitor",
+    "sequence": 1,
+    "minimum_version": "1.0.24",
+    "latest_version": "1.0.24",
+    "issued_at": 1796319432
+  },
+  "signature": "VX683afvfrq5UCiWOmdzDsmXWqAH3FkEINCBWbTSqgh4yBjKDxGQ5coD2uIsSQxY5RJjVaLSxq5D6VXEaqt/Cw=="
+}
