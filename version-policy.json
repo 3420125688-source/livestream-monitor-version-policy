@@ -2,10 +2,10 @@
   "policy": {
     "schema": 1,
     "product": "livestream-monitor",
-    "sequence": 1,
-    "minimum_version": "1.0.24",
-    "latest_version": "1.0.24",
-    "issued_at": 1796319432
+    "sequence": 2,
+    "minimum_version": "1.0.25",
+    "latest_version": "1.0.25",
+    "issued_at": 1796757786
   },
-  "signature": "VX683afvfrq5UCiWOmdzDsmXWqAH3FkEINCBWbTSqgh4yBjKDxGQ5coD2uIsSQxY5RJjVaLSxq5D6VXEaqt/Cw=="
+  "signature": "XlT4mciXGp5o3V1dlm1yXGgiFxatAc+9xpZ/duKLLMreKzmJ1LfN5CLPcAUP5Zy3jG8v4yNV3uZazD2SIRmpAg=="
 }
